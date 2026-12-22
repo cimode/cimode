@@ -44,7 +44,7 @@
 
 | Company | Role | When | Highlight |
 | --- | --- | --- | --- |
-| **Memora** | Software Engineer | 2026 – now | Sole engineer · 13 merchants · 6× monthly scans |
+| **Memora** | Senior Full-Stack Engineer | 2026 – now | Sole engineer · 13 merchants · 6× monthly scans |
 | **Freelance** | Senior Full-Stack, Agentic AI | 2026 – now | AI chat, WhatsApp agents, booking platforms |
 | **Bancolombia** via Pragma | Integration Engineer | 2025 – 26 | Release pipelines for ~6 banking services |
 | **Walter AI** · freelance | AI Software Engineer | 2025 | LangGraph architecture + eval system |
