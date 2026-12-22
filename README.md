@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Senior Software Engineer · AI systems &amp; backend</b><br>
-  <sub>Bogotá, Colombia (UTC-5) · English C1 · CTO &amp; co-founder @ Memora</sub>
+  <sub>Bogotá, Colombia (UTC-5) · English C1</sub>
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 
 | Company | Role | When | Highlight |
 | --- | --- | --- | --- |
-| **Memora** | CTO & co-founder | 2026 – now | Sole engineer · 13 merchants · 6× monthly scans |
+| **Memora** | Software Engineer | 2026 – now | Sole engineer · 13 merchants · 6× monthly scans |
 | **Freelance** | Senior Full-Stack, Agentic AI | 2026 – now | AI chat, WhatsApp agents, booking platforms |
 | **Bancolombia** via Pragma | Integration Engineer | 2025 – 26 | Release pipelines for ~6 banking services |
 | **Walter AI** · freelance | AI Software Engineer | 2025 | LangGraph architecture + eval system |
