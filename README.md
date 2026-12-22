@@ -19,14 +19,6 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><h2>6×</h2><sub>monthly usage growth on the SaaS<br>I architect and run alone</sub></td>
-    <td align="center" width="33%"><h2>10k+/day</h2><sub>transactions on the AT&amp;T<br>platform I led</sub></td>
-    <td align="center" width="33%"><h2>−50%</h2><sub>query latency after the<br>Postgres redesign at Softgic</sub></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
     <th width="50%" align="left">🧠 AI systems</th>
     <th width="50%" align="left">⚙️ Platform &amp; backend</th>
   </tr>
