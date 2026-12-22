@@ -1,55 +1,76 @@
-# Hi, I'm Cristian Moreno
+<h1 align="center">Cristian Moreno</h1>
 
-**Full-Stack Engineer · Backend & Agentic AI** — Bogotá, Colombia (UTC-5) · English C1 / Spanish native
+<p align="center">
+  <b>Senior Software Engineer · AI systems &amp; backend</b><br>
+  <sub>Bogotá, Colombia (UTC-5) · English C1 · CTO &amp; co-founder @ Memora</sub>
+</p>
 
-I build production systems end to end: data model, API, infrastructure, and the AI features that take real actions inside the product. Four years shipping software for banking (Bancolombia), telecom (AT&T), enterprise automation (Softgic) and SaaS. Today I'm **CTO & co-founder of [Memora](https://itsmemoracards.com)**, a multi-tenant loyalty SaaS where I'm the sole engineer.
+<p align="center">
+  <a href="https://cimodev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-cimodev.vercel.app-111?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/cristianfmorenoc"><img src="https://img.shields.io/badge/LinkedIn-cristianfmorenoc-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:cristian.moreno.tech@gmail.com"><img src="https://img.shields.io/badge/Email-cristian.moreno.tech%40gmail.com-444?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-senior_remote_roles-2ea043?style=flat-square" alt="Open to senior remote roles">
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-cimodev.vercel.app-111?style=flat-square)](https://cimodev.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-cristianfmorenoc-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristianfmorenoc)
-[![Email](https://img.shields.io/badge/Email-cristian.moreno.tech%40gmail.com-444?style=flat-square&logo=gmail&logoColor=white)](mailto:cristian.moreno.tech@gmail.com)
+<p align="center">
+  I design and ship production systems where LLMs take real actions (tool calling, MCP servers, multi-model routing, evals)<br>
+  on top of solid PostgreSQL and TypeScript backends. 4 years across <b>banking, telecom and SaaS</b>.
+</p>
 
----
+<table>
+  <tr>
+    <td align="center" width="33%"><h2>6×</h2><sub>monthly usage growth on the SaaS<br>I architect and run alone</sub></td>
+    <td align="center" width="33%"><h2>10k+/day</h2><sub>transactions on the AT&amp;T<br>platform I led</sub></td>
+    <td align="center" width="33%"><h2>−50%</h2><sub>query latency after the<br>Postgres redesign at Softgic</sub></td>
+  </tr>
+</table>
 
-### What I'm working on
+<table>
+  <tr>
+    <th width="50%" align="left">🧠 AI systems</th>
+    <th width="50%" align="left">⚙️ Platform &amp; backend</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Multi-model routing</b><br><sub>classifier → tool-calling model → Claude fallback, via AI Gateway</sub><br><br>
+      <b>MCP server as the action layer</b><br><sub>Memora's in-product agent changes real product data</sub><br><br>
+      <b>Evals</b><br><sub>edge cases, response accuracy and per-tool latency (Walter AI)</sub><br><br>
+      <b>LangGraph · RAG · agent workflows</b><br><sub>restaurant assistant, WhatsApp commerce agent with ERP sync</sub><br><br>
+      <b>Agent orchestration</b><br><sub><a href="https://github.com/mad-core">MAD</a>: autonomous Claude Code sessions, event-sourced, Redis + SSE</sub>
+    </td>
+    <td valign="top">
+      <b>Multi-tenant Postgres</b><br><sub>shared-schema isolation, lint-enforced boundaries, cross-tenant tests</sub><br><br>
+      <b>Modular monolith on Vercel</b><br><sub>REST API + webhooks + 9 crons, Neon prod/staging branches</sub><br><br>
+      <b>CI/CD in banking</b><br><sub>Azure DevOps → Kubernetes / AWS for ~6 Bancolombia services</sub><br><br>
+      <b>Performance &amp; cost</b><br><sub>−50% latency · −35% infra cost · 99.9% uptime on AWS</sub><br><br>
+      <b>Team lead</b><br><sub>led 5+ engineers (AT&amp;T) and a 4-person AI automation cell (Softgic)</sub>
+    </td>
+  </tr>
+</table>
 
-- **Memora** — Digital loyalty SaaS (B2B2C). Next.js, TypeScript, Neon Postgres, Vercel. Tenant isolation on a shared schema, REST API + MCP server, 9 cron jobs, Apple/Google Wallet passes, Stripe, Meta APIs. Aug–Nov 2026: monthly scans 85 → 509 (6×), 13 active merchants, 995 wallet passes installed.
-- **MEMO** — Memora's in-product AI assistant: request classifier → tool-calling model → Claude Sonnet fallback through Vercel AI Gateway, executing actions through Memora's MCP server.
-- **[MAD – Multi Agent Development](https://github.com/mad-core)** — Open-source infrastructure to orchestrate autonomous Claude Code sessions: event-sourced, Redis fan-out, SSE transport, agents in isolated environments running plan → code → test → deploy.
+## Experience
 
-### Selected repositories
+| Company | Role | When | Highlight |
+| --- | --- | --- | --- |
+| **Memora** | CTO & co-founder | 2026 – now | Sole engineer · 13 merchants · 6× monthly scans |
+| **Freelance** | Senior Full-Stack, Agentic AI | 2026 – now | AI chat, WhatsApp agents, booking platforms |
+| **Bancolombia** via Pragma | Integration Engineer | 2025 – 26 | Release pipelines for ~6 banking services |
+| **Walter AI** · freelance | AI Software Engineer | 2025 | LangGraph architecture + eval system |
+| **Softgic** | Automation Lead | 2024 – 25 | Led 4 engineers · −50% latency · −35% infra |
+| **AT&T** via 5IG | Full-Stack, Automation Architect | 2023 – 24 | Led 5+ engineers · 10k+ tx/day |
 
-| Project | What it shows | Stack |
-| --- | --- | --- |
-| [mad-core/mad-edge](https://github.com/mad-core/mad-edge) | Self-hosted layer to queue, schedule and run coding-agent work across repos and open a PR with the result | Docker · Redis · SSE · Claude Code |
-| [memora-design](https://github.com/cimode/memora-design) | Memora's design system and design skills packaged as a Claude Code plugin marketplace | CSS · Claude Code plugins |
-| [whatsapp-chatbot-factory](https://github.com/cimode/whatsapp-chatbot-factory) | Clone-and-deploy WhatsApp GPT chatbot template: Redis message batching, split and validated replies, one-script bootstrap | n8n · Evolution API · Redis · Docker |
-| [platanus-hack-26-co-team-25](https://github.com/cimode/platanus-hack-26-co-team-25) | dipia — Platanus Hack 26 team project; I wrote ~56% of the commits, mainly the domain layer, adapters and e2e tests | Next.js · Neon · Vitest · Playwright |
-| [st-hiring-backend-cimode](https://github.com/cimode/st-hiring-backend-cimode) · [frontend](https://github.com/cimode/st-hiring-frontend-cimode) | Senior full-stack take-home, hand-written | TypeScript · Node · React |
-| [ai-processing](https://github.com/cimode/ai-processing) · [demo](https://ai-processing.vercel.app) | Take-home: streaming AI summarizer and tone rewriter with request cancellation | Next.js 15 · Vercel AI SDK · AI Gateway |
+## Code you can read
 
-Most of my client and product work lives in private repositories. Case studies with architecture notes are on [cimodev.vercel.app](https://cimodev.vercel.app).
+| Repo | Why it's worth a look |
+| --- | --- |
+| [mad-edge](https://github.com/mad-core/mad-edge) | Queues and schedules coding-agent work across repos, then opens the PR |
+| [st-hiring-backend](https://github.com/cimode/st-hiring-backend-cimode) · [frontend](https://github.com/cimode/st-hiring-frontend-cimode) | Senior take-home · 70 + 62 tests, strict API contracts |
+| [ai-processing](https://github.com/cimode/ai-processing) | Streaming LLM app with cancellation · [live demo](https://ai-processing.vercel.app) |
+| [platanus-hack-26](https://github.com/cimode/platanus-hack-26-co-team-25) | Hackathon team build · hexagonal architecture, 59 test files, Neon branch per PR |
+| [memora-design](https://github.com/cimode/memora-design) | Design system + agent skills shipped as a Claude Code plugin marketplace |
 
-### Stack
+<sub>Most product and client work is private. Case studies with architecture notes: <a href="https://cimodev.vercel.app">cimodev.vercel.app</a></sub>
 
-**Core:** PostgreSQL · Node.js · TypeScript · Next.js (App Router) · Vercel · Claude Code
-**Backend & data:** Hono · Express · NestJS · FastAPI · Prisma · Neon · Supabase · MongoDB
-**Agentic AI:** Vercel AI SDK · AI Gateway · LangGraph · MCP · RAG · Pinecone · function calling · evals · n8n
-**Infra:** Docker · AWS · Azure DevOps · Kubernetes · Cloudflare · CI/CD · Sentry · PostHog
-**Integrations:** Stripe · Apple/Google Wallet · Meta APIs (WhatsApp, Instagram) · Twilio · Resend · Google Calendar
-
-### Experience
-
-| Role | Company | Period |
-| --- | --- | --- |
-| CTO & Co-founder | Memora — Digital Loyalty SaaS | Jun 2026 – present |
-| Senior Full-Stack Engineer | Freelance — Agentic AI & Web | May 2026 – present |
-| Integration Engineer | Pragma · Bancolombia contractor | Oct 2025 – May 2026 |
-| AI Software Engineer | Freelance — Walter AI, Ecopetrol, Makesens | Jun 2025 – Sep 2025 |
-| Automation Lead – Full Stack | Softgic | Apr 2024 – May 2025 |
-| Full-Stack Engineer – Automation Architect | 5IG Solutions · AT&T contractor | Feb 2023 – Apr 2024 |
-
-A few results: −50% query response time and −35% infra costs at Softgic; a Power Apps ERP for AT&T operations processing 10,000+ transactions/day; a Python dashboard that removed 40 hours/week of manual Excel work for 40 sales leaders.
-
----
-
-Open to full-time remote roles (backend, full-stack, AI engineering) and freelance projects. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/cristianfmorenoc) or [email](mailto:cristian.moreno.tech@gmail.com).
+<p>
+<kbd>TypeScript</kbd> <kbd>Node.js</kbd> <kbd>PostgreSQL</kbd> <kbd>Next.js</kbd> <kbd>Python</kbd> <kbd>Vercel AI SDK</kbd> <kbd>LangGraph</kbd> <kbd>MCP</kbd> <kbd>RAG</kbd> <kbd>Evals</kbd> <kbd>Docker</kbd> <kbd>AWS</kbd> <kbd>Kubernetes</kbd> <kbd>Claude Code</kbd>
+</p>
